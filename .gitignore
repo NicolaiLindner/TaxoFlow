@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+*.csv
+data/
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+configs/*.json
+!configs/*_example.json
+!configs/*_food.json
+taxonomy.json
+
+# Test files (optional - comment out if you want to include examples)
+# train_example.csv
+# test_example.csv
+# test_example_labeled.csv

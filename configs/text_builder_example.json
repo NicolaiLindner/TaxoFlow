@@ -1,0 +1,30 @@
+{
+  "text_role": "canonical",
+  "lang": "de-DE",
+  "fields": [
+    {
+      "name": "title",
+      "weight": 2.0,
+      "required": true
+    },
+    {
+      "name": "brand",
+      "weight": 1.0,
+      "required": false
+    },
+    {
+      "name": "description",
+      "weight": 1.0,
+      "required": false
+    },
+    {
+      "name": "attributes",
+      "weight": 1.0,
+      "required": false
+    }
+  ],
+  "format": "key_value_lines",
+  "max_chars": 6000,
+  "drop_empty": true,
+  "field_separator": "\n"
+}

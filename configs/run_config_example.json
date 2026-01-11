@@ -1,0 +1,29 @@
+{
+  "tenant_key": "GLOBAL",
+  "train_dataset_key": "food_train_v1",
+  "test_dataset_key": "food_test_v1",
+  "labelset_key": "food_category_v1",
+  
+  "embedding_model": "text-embedding-3-small",
+  "embedding_dims": 1536,
+  
+  "retrieval_k": 8,
+  "retrieval_min_similarity": 0.65,
+  "retrieval_use_only_examples": true,
+  "example_quality_min": 80,
+  
+  "llm_fast": "gpt-4o-mini",
+  "llm_deep": "gpt-4o",
+  "escalation": {
+    "enabled": true,
+    "confidence_threshold": 0.70,
+    "ambiguity_margin": 0.05,
+    "min_children_for_deep": 8,
+    "weak_retrieval_threshold": 0.65
+  },
+  
+  "prompt_version": "v1",
+  "max_depth": 50,
+  "allow_null": true,
+  "max_candidates_per_level": 80
+}
